@@ -1,7 +1,7 @@
 /* =====================================================================
    PENGATURAN WEBSITE — CENTRAL NIAGA HARDWARE
    ---------------------------------------------------------------------
-   File ini diperbarui oleh halaman admin (/admin/) — 29/11/2026, 14.07.11.
+   File ini diperbarui oleh halaman admin (/admin/) — 9/12/2026, 15.32.07.
    Paling mudah mengubah isi website lewat halaman admin. Mengedit file ini
    langsung juga boleh (lihat panduan/foto.md).
 
@@ -727,6 +727,31 @@ const PENGATURAN = {
         { kode: "SM-40", nama: "4 LITER", foto: "foto/produk/pemadam-kebakaran-otomatis/motif/4-liter", tekstur: "stn" }
       ],
       seri: "PEMADAM KEBAKARAN OTOMATIS"
+    },
+    {
+      id: "power-tools-dca",
+      nama: "POWER TOOLS DCA",
+      merek: "DCA",
+      tagline: "POWER TOOLS DCA",
+      deskripsi: "Power tools adalah alat bantu kerja yang digerakkan oleh tenaga tambahan seperti listrik, baterai (cordless), atau udara bertekanan (pneumatik). Berbeda dengan alat manual, power tools dirancang untuk memberikan kekuatan, kecepatan, dan presisi lebih tinggi, menjadikannya pilihan utama dalam berbagai sektor pekerjaan teknis.",
+      sampul: "foto/produk/power-tools-dca/sampul",
+      galeri: "foto/produk/power-tools-dca/galeri",
+      tekstur: "stn",
+      spesifikasi: [],
+      seri: "TOOLS",
+      motif: [
+        { kode: "ASJ25B", nama: "DCA DIE GRINDER", foto: "foto/produk/power-tools-dca/motif/asj25b", tekstur: "stn" },
+        { kode: "ASJ03-25", nama: "DCA DIE GRINDER", foto: "foto/produk/power-tools-dca/motif/asj03-25", tekstur: "stn" },
+        { kode: "AJZ02-10A", nama: "DCA ELECTRIC DRILL", foto: "foto/produk/power-tools-dca/motif/ajz02-10a", tekstur: "stn" },
+        { kode: "ADQF32", nama: "DCA BLOWER", foto: "foto/produk/power-tools-dca/motif/adqf32", tekstur: "stn" },
+        { kode: "AQU16", nama: "DCA MIXER", foto: "foto/produk/power-tools-dca/motif/aqu16", tekstur: "stn" },
+        { kode: "AZC05-26B", nama: "DCA ROTARY HAMMER", foto: "foto/produk/power-tools-dca/motif/azc05-26b", tekstur: "stn" },
+        { kode: "AZE110", nama: "DCA CUT OFF", foto: "foto/produk/power-tools-dca/motif/aze110", tekstur: "stn" },
+        { kode: "ASM03-100A", nama: "DCA ANGLE GRINDER", foto: "foto/produk/power-tools-dca/motif/asm03-100a", tekstur: "stn" },
+        { kode: "AZG10", nama: "DCA DEMOLITION HAMMER", foto: "foto/produk/power-tools-dca/motif/azg10", tekstur: "stn" },
+        { kode: "AZG20", nama: "DCA DEMOLITION HAMMER", foto: "foto/produk/power-tools-dca/motif/azg20", tekstur: "stn" },
+        { kode: "AZG6", nama: "DCA BREAKER", foto: "foto/produk/power-tools-dca/motif/azg6", tekstur: "stn" }
+      ]
     }
   ],
   ulasan: {
