@@ -1,7 +1,7 @@
 /* =====================================================================
    PENGATURAN WEBSITE — CENTRAL NIAGA HARDWARE
    ---------------------------------------------------------------------
-   File ini diperbarui oleh halaman admin (/admin/) — 9/12/2026, 15.32.07.
+   File ini diperbarui oleh halaman admin (/admin/) — 11/12/2026, 15.14.18.
    Paling mudah mengubah isi website lewat halaman admin. Mengedit file ini
    langsung juga boleh (lihat panduan/foto.md).
 
@@ -752,6 +752,52 @@ const PENGATURAN = {
         { kode: "AZG20", nama: "DCA DEMOLITION HAMMER", foto: "foto/produk/power-tools-dca/motif/azg20", tekstur: "stn" },
         { kode: "AZG6", nama: "DCA BREAKER", foto: "foto/produk/power-tools-dca/motif/azg6", tekstur: "stn" }
       ]
+    },
+    {
+      id: "power-tools-h-l",
+      nama: "POWER TOOLS H&L",
+      merek: "H&L",
+      tagline: "POWER TOOLS H&L",
+      deskripsi: "Power tools adalah alat bantu kerja yang digerakkan oleh tenaga tambahan seperti listrik, baterai (cordless), atau udara bertekanan (pneumatik). Berbeda dengan alat manual, power tools dirancang untuk memberikan kekuatan, kecepatan, dan presisi lebih tinggi, menjadikannya pilihan utama dalam berbagai sektor pekerjaan teknis.",
+      sampul: "foto/produk/power-tools-h-l/sampul",
+      galeri: "foto/produk/power-tools-h-l/galeri",
+      tekstur: "stn",
+      spesifikasi: [],
+      motif: [
+        {
+          kode: "HL 9000",
+          nama: "MESIN AMPLAS DINDING",
+          foto: "foto/produk/power-tools-h-l/motif/mesin-amplas-dinding",
+          tekstur: "stn"
+        },
+        { kode: "F30", nama: "AIR NAILER ", foto: "foto/produk/power-tools-h-l/motif/f30", tekstur: "stn" },
+        { kode: "T50", nama: "AIR NAILER ", foto: "foto/produk/power-tools-h-l/motif/t50", tekstur: "stn" },
+        { kode: "H L 719", nama: "SPRAY GUN", foto: "foto/produk/power-tools-h-l/motif/spray-gun", tekstur: "stn" },
+        {
+          kode: "CCS 5112",
+          nama: "CHAIN SAW BATERAI",
+          foto: "foto/produk/power-tools-h-l/motif/chain-saw-baterai",
+          tekstur: "stn"
+        },
+        { kode: "HL312", nama: "CORDLESS DRILL", foto: "foto/produk/power-tools-h-l/motif/cordless-drill", tekstur: "stn" },
+        { kode: "HL 2 26 DRE", nama: "BOR BETON", foto: "foto/produk/power-tools-h-l/motif/bor-beton", tekstur: "stn" },
+        { kode: "Hl 8050", nama: "MESIN POLES", foto: "foto/produk/power-tools-h-l/motif/mesin-poles", tekstur: "stn" },
+        {
+          kode: "HL 6115",
+          nama: "MESIN GERGAJI UKIR",
+          foto: "foto/produk/power-tools-h-l/motif/mesin-gergaji-ukir",
+          tekstur: "stn"
+        },
+        { kode: "HL 3703", nama: "MESIN TRIMMER", foto: "foto/produk/power-tools-h-l/motif/mesin-trimmer", tekstur: "stn" },
+        { kode: "PRO 5806B", nama: "CIRCULAR SAW", foto: "foto/produk/power-tools-h-l/motif/circular-saw", tekstur: "stn" },
+        {
+          kode: "HL8813 H&L ",
+          nama: "MESIN BOR DUDUK",
+          foto: "foto/produk/power-tools-h-l/motif/mesin-bor-duduk",
+          tekstur: "stn"
+        }
+      ],
+      seri: "TOOLS"
     }
   ],
   ulasan: {
