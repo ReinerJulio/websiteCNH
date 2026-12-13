@@ -1,7 +1,7 @@
 /* =====================================================================
    PENGATURAN WEBSITE — CENTRAL NIAGA HARDWARE
    ---------------------------------------------------------------------
-   File ini diperbarui oleh halaman admin (/admin/) — 11/12/2026, 15.14.18.
+   File ini diperbarui oleh halaman admin (/admin/) — 13/12/2026, 14.59.50.
    Paling mudah mengubah isi website lewat halaman admin. Mengedit file ini
    langsung juga boleh (lihat panduan/foto.md).
 
@@ -796,6 +796,66 @@ const PENGATURAN = {
           foto: "foto/produk/power-tools-h-l/motif/mesin-bor-duduk",
           tekstur: "stn"
         }
+      ],
+      seri: "TOOLS"
+    },
+    {
+      id: "power-tools-makita",
+      nama: "POWER TOOLS MAKITA",
+      merek: "MAKITA",
+      tagline: "POWER TOOLS MAKITA",
+      deskripsi: "Power tools adalah alat bantu kerja yang digerakkan oleh tenaga tambahan seperti listrik, baterai (cordless), atau udara bertekanan (pneumatik). Berbeda dengan alat manual, power tools dirancang untuk memberikan kekuatan, kecepatan, dan presisi lebih tinggi, menjadikannya pilihan utama dalam berbagai sektor pekerjaan teknis.",
+      sampul: "foto/produk/power-tools-makita/sampul",
+      galeri: "foto/produk/power-tools-makita/galeri",
+      tekstur: "stn",
+      spesifikasi: [],
+      motif: [
+        {
+          kode: "KP0800",
+          nama: "MAKITA  Planer (Serut Kayu)",
+          foto: "foto/produk/power-tools-makita/motif/kp0800",
+          tekstur: "stn"
+        },
+        {
+          kode: "RP0900",
+          nama: "MAKITA Router (Profil Kayu)",
+          foto: "foto/produk/power-tools-makita/motif/rp0900",
+          tekstur: "stn"
+        },
+        {
+          kode: "B04556",
+          nama: "MAKITA Finishing Sander (Amplas)",
+          foto: "foto/produk/power-tools-makita/motif/makita-finishing-sander-amplas",
+          tekstur: "stn"
+        },
+        {
+          kode: "5007N",
+          nama: "MAKITA Circular Saw (Gergaji Kayu)",
+          foto: "foto/produk/power-tools-makita/motif/makita-circular-saw-gergaji-kayu",
+          tekstur: "stn"
+        },
+        {
+          kode: "RT0700C",
+          nama: "MAKITA Trimmer (Router Tangan)",
+          foto: "foto/produk/power-tools-makita/motif/makita-trimmer-router-tangan",
+          tekstur: "stn"
+        },
+        {
+          kode: " LS1018",
+          nama: "MAKITA Miter Saw (Gergaji Potong)",
+          foto: "foto/produk/power-tools-makita/motif/makita-miter-saw-gergaji-potong",
+          tekstur: "stn"
+        },
+        {
+          kode: "LS0816F",
+          nama: "MAKITA  Sliding Miter Saw",
+          foto: "foto/produk/power-tools-makita/motif/makita",
+          tekstur: "stn"
+        },
+        { kode: "M0600B", nama: "MAKITA  Bor Listrik", foto: "foto/produk/power-tools-makita/motif/makita-2", tekstur: "stn" },
+        { kode: "HP-1630", nama: "MAKITA  Bor Beton", foto: "foto/produk/power-tools-makita/motif/makita-3", tekstur: "stn" },
+        { nama: "MAKITA Heat Guns", foto: "foto/produk/power-tools-makita/motif/makita-heat-guns", tekstur: "stn" },
+        { kode: "DJV184Z", nama: "MAKITA Jigsaw", foto: "foto/produk/power-tools-makita/motif/makita-4", tekstur: "stn" }
       ],
       seri: "TOOLS"
     }
