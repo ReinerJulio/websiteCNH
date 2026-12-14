@@ -1,7 +1,7 @@
 /* =====================================================================
    PENGATURAN WEBSITE — CENTRAL NIAGA HARDWARE
    ---------------------------------------------------------------------
-   File ini diperbarui oleh halaman admin (/admin/) — 13/12/2026, 14.59.50.
+   File ini diperbarui oleh halaman admin (/admin/) — 14/12/2026, 17.14.25.
    Paling mudah mengubah isi website lewat halaman admin. Mengedit file ini
    langsung juga boleh (lihat panduan/foto.md).
 
@@ -858,6 +858,30 @@ const PENGATURAN = {
         { kode: "DJV184Z", nama: "MAKITA Jigsaw", foto: "foto/produk/power-tools-makita/motif/makita-4", tekstur: "stn" }
       ],
       seri: "TOOLS"
+    },
+    {
+      id: "tandon",
+      nama: "TANDON",
+      merek: "PROFIL TANK",
+      tagline: "TANDON AIR",
+      deskripsi: "Profil Tank adalah merk yang telah dikenal luas dalam industri toren air. Tipe tangki air yang disediakannya beragam, mulai berbahan plastik hingga stainless steel. Ukurannya pun banyak hingga bisa disesuaikan kebutuhan kapasitas (rumah tinggal, bangunan massal, maupun industrial). ",
+      sampul: "foto/produk/tandon/sampul",
+      galeri: "foto/produk/tandon/galeri",
+      tekstur: "stn",
+      spesifikasi: [],
+      motif: [
+        { nama: "TDA Series BASIC & PRO series", foto: "foto/produk/tandon/motif/tda-series-basic-pro-series", tekstur: "stn" },
+        {
+          nama: "PS Series DATAR & PS Series KAKI (STAINLESS)",
+          foto: "foto/produk/tandon/motif/ps-series-datar-ps-series-kaki-stainless",
+          tekstur: "stn"
+        },
+        { nama: "EZ-DRAIN SERIES", foto: "foto/produk/tandon/motif/ez-drain-series", tekstur: "stn" },
+        { nama: "BPE Series", foto: "foto/produk/tandon/motif/bpe-series", tekstur: "stn" },
+        { nama: "SEPTIC TANK", foto: "foto/produk/tandon/motif/septic-tank", tekstur: "stn" },
+        { nama: "STONE series", foto: "foto/produk/tandon/motif/stone-series", tekstur: "stn" }
+      ],
+      seri: "TANDON"
     }
   ],
   ulasan: {
