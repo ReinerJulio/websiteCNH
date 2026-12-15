@@ -1,7 +1,7 @@
 /* =====================================================================
    PENGATURAN WEBSITE — CENTRAL NIAGA HARDWARE
    ---------------------------------------------------------------------
-   File ini diperbarui oleh halaman admin (/admin/) — 14/12/2026, 17.14.25.
+   File ini diperbarui oleh halaman admin (/admin/) — 15/12/2026, 09.14.02.
    Paling mudah mengubah isi website lewat halaman admin. Mengedit file ini
    langsung juga boleh (lihat panduan/foto.md).
 
@@ -882,6 +882,29 @@ const PENGATURAN = {
         { nama: "STONE series", foto: "foto/produk/tandon/motif/stone-series", tekstur: "stn" }
       ],
       seri: "TANDON"
+    },
+    {
+      id: "bak-air-terazzo",
+      nama: "BAK AIR TERAZZO",
+      merek: "TERAZZO",
+      tagline: "BAK AIR TERAZZO",
+      deskripsi: "adalah bak penampung air yang dibuat menggunakan material teraso dan dirancang untuk memenuhi kebutuhan kamar mandi sekaligus memberikan nilai estetika pada ruangan.",
+      sampul: "foto/produk/bak-air-terazzo/sampul",
+      galeri: "foto/produk/bak-air-terazzo/galeri",
+      tekstur: "stn",
+      spesifikasi: [],
+      motif: [
+        { kode: "Retak", nama: "Terazzo Apollo", foto: "foto/produk/bak-air-terazzo/motif/retak", tekstur: "stn" },
+        { kode: "Retak Coklat", nama: "Terazzo Iris", foto: "foto/produk/bak-air-terazzo/motif/retak-coklat", tekstur: "stn" },
+        { kode: "Marble", nama: "Terazzo Apollo", foto: "foto/produk/bak-air-terazzo/motif/marble", tekstur: "stn" },
+        { kode: "Urat Kayu", nama: "Terazzo Gentong", foto: "foto/produk/bak-air-terazzo/motif/urat-kayu", tekstur: "stn" },
+        { kode: "Besar", nama: "Terazzo Kendang", foto: "foto/produk/bak-air-terazzo/motif/besar", tekstur: "stn" },
+        { kode: "Besar", nama: "Terazzo Gentong", foto: "foto/produk/bak-air-terazzo/motif/besar-2", tekstur: "stn" },
+        { nama: "Terazzo Blimbing", foto: "foto/produk/bak-air-terazzo/motif/terazzo-blimbing", tekstur: "stn" },
+        { nama: "Terazzo Sisik", foto: "foto/produk/bak-air-terazzo/motif/terazzo-sisik", tekstur: "stn" },
+        { kode: "Besar", nama: "Terazzo Iris", foto: "foto/produk/bak-air-terazzo/motif/besar-3", tekstur: "stn" }
+      ],
+      seri: "BAK AIR"
     }
   ],
   ulasan: {
