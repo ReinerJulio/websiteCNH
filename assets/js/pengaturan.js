@@ -1,7 +1,7 @@
 /* =====================================================================
    PENGATURAN WEBSITE — CENTRAL NIAGA HARDWARE
    ---------------------------------------------------------------------
-   File ini diperbarui oleh halaman admin (/admin/) — 15/12/2026, 09.14.02.
+   File ini diperbarui oleh halaman admin (/admin/) — 18/12/2026, 17.46.35.
    Paling mudah mengubah isi website lewat halaman admin. Mengedit file ini
    langsung juga boleh (lihat panduan/foto.md).
 
@@ -905,6 +905,50 @@ const PENGATURAN = {
         { kode: "Besar", nama: "Terazzo Iris", foto: "foto/produk/bak-air-terazzo/motif/besar-3", tekstur: "stn" }
       ],
       seri: "BAK AIR"
+    },
+    {
+      id: "timbangan-digital",
+      nama: "TIMBANGAN DIGITAL",
+      merek: "SOJIKYO - CAPASITO",
+      tagline: "TIMBANGAN DIGITAL",
+      deskripsi: "alat ukur elektronik yang menggunakan sensor untuk menentukan massa suatu objek dan menampilkannya pada layar digital.\nTingkat akurasi yang tinggi, kemudahan pembacaan, dan fitur-fitur canggih menjadikan timbangan digital pilihan utama di berbagai bidang.\n",
+      sampul: "foto/produk/timbangan-digital/sampul",
+      galeri: "foto/produk/timbangan-digital/galeri",
+      tekstur: "stn",
+      spesifikasi: [],
+      motif: [
+        {
+          kode: "Batik ECO30",
+          nama: "Timbangan Sojikyo ",
+          foto: "foto/produk/timbangan-digital/motif/batik-eco30",
+          tekstur: "stn"
+        },
+        {
+          kode: "Banyu Biru ECO30 ",
+          nama: "Timbangan Sojikyo",
+          foto: "foto/produk/timbangan-digital/motif/banyu-biru-eco30",
+          tekstur: "stn"
+        },
+        {
+          kode: "HPS 3000",
+          nama: "Timbangan Sojikyo Laboratorium",
+          foto: "foto/produk/timbangan-digital/motif/hps-3000",
+          tekstur: "stn"
+        },
+        {
+          kode: "HPS 150001",
+          nama: "Timbangan Laboratorium Sojikyo",
+          foto: "foto/produk/timbangan-digital/motif/hps-150001",
+          tekstur: "stn"
+        },
+        {
+          kode: "Table Scale Capasito",
+          nama: "Timbangan Digital",
+          foto: "foto/produk/timbangan-digital/motif/table-scale-capasito",
+          tekstur: "stn"
+        }
+      ],
+      seri: "TIMBANGAN DIGITAL"
     }
   ],
   ulasan: {
