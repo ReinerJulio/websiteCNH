@@ -1,7 +1,7 @@
 /* =====================================================================
    PENGATURAN WEBSITE — CENTRAL NIAGA HARDWARE
    ---------------------------------------------------------------------
-   File ini diperbarui oleh halaman admin (/admin/) — 18/12/2026, 17.46.35.
+   File ini diperbarui oleh halaman admin (/admin/) — 18/12/2026, 17.48.44.
    Paling mudah mengubah isi website lewat halaman admin. Mengedit file ini
    langsung juga boleh (lihat panduan/foto.md).
 
